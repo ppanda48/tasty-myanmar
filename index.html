@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+   <title>Tasty Myanmar | Canteen Service</title>
+   <link rel="icon" href="img/favicon.ico">
+   <link rel="stylesheet" href="css/style.css">
+   <link rel="stylesheet" href="css/home/home.css">
+   <link rel='stylesheet' media='screen and (max-width: 1250px)' href='css/home/mhome.css'>
+   <!-- <script async src="https://api.countapi.xyz/hit/tasty-myanmar.netlify.app/a6952c75-c985-4ec5-9080-52ed4a54194a?callback=websiteVisits"></script> -->
+</head>
+
+<body>
+   <div id="preloader"></div>
+
+   <div class="nav">
+      <img class="logo" src="img/logo.png">
+      <label class="title"> Tasty Myanmar </label><br>
+      <label class="serviceText"> Canteen Service </label>
+      <div class="menuBox">
+         <ul type="none">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="delievery.html">Delievery</a></li>
+            <li onclick="scrollToAbout(1)">Contact Us</li>
+         </ul>
+      </div>
+      <div class="showMMenu" id="mMenu">
+         <div id="bar1"></div>
+         <div id="bar2"></div>
+         <div id="bar3"></div>
+      </div>
+   </div>
+   <div class="mMenuBox" id="mMenuBox">
+      <ul type="none">
+         <li><a href="index.html">Home</a></li>
+         <li><a href="delievery.html">Delievery</a></li>
+         <li onclick="scrollToAbout(1)"><a>Contact Us</a></li>
+      </ul>
+   </div>
+      
+   <div class="col-1">
+      <div>
+         <p> <b> What's Tasty Myanmar Canteen? </b> </p><br>
+         <p> Tasty Myanmar Canteen is a canteen service in Sales Gallery, Star City. It is for Star City staffs to serve but you can still come and enjoy the delicious food here. </p><br>
+         <button onclick="scrollToAbout()"> Come and try now > </button>
+         <label class="lText" style="position: relative; left: 10px; font-size: 14px;"> Looking for delievery? Delievery service isn't available yet! </label>
+            <br>
+         <label class="mText" style="position: relative; top: 10px; font-size: 14px;"> Looking for delievery? Delievery service isn't available yet! </label>
+      </div>
+   </div>
+   <div class="col-2">
+      <img src="img/canteenfview.jpg">
+   </div>
+      <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+   <div class="col-33">
+      <div class="card">
+         <img src="img/dish.png">
+         <p> Over </p>
+         <p id="counter1" class="sta1">1597</p>
+         <p> Dishes Sold! </p>
+      </div>
+   </div>
+   <div class="col-33">
+      <div class="card">
+         <img src="img/user-tie.svg">
+         <p> Over </p>
+         <p id="counter2" class="sta2">1027</p>
+         <p> People Served! </p>
+      </div>
+   </div>
+   <div class="col-33 mBigCard">
+      <div class="card sCard">
+         <img src="img/visit.png">
+         <p id="counter3" class="sta3">578</p>
+         <p> Website Visits! </p>
+      </div>
+   </div>
+      <br><br><br><br><br><br><br><br><br><br><br>
+   
+   <div class="bottomArea">
+      <div class="col-25 links">
+         <div>
+            <p class="bold"> Find Out More </p><br>
+            <ul type="none">
+               <li>
+                  <a href="index.html">Home</a>
+               </li>
+               <li>
+                  <a href="delievery.html">Delievery</a>
+               </li>
+               <li>
+                  <a onclick="scrollToAbout()">Contact Us</a>
+               </li>
+            </ul>
+         </div>
+      </div>
+
+      <div class="col-25 opening-time">
+         <div>
+            <p class="bold"> Opening Times ( Mon - Fri ) </p><br>
+            <ul type="none">
+               <li> Breakfast: 8am - 9am </li>
+               <li> Lunch: 11am - 12pm </li>
+               <li> Tea Time: 2pm - 4pm </li>
+            </ul>
+         </div>
+      </div>
+
+      <div class="col-25 location">
+         <div id="console" onclick="console.log(document.getElementById('console').offsetWidth)">
+            <p class="bold"> Location - </p><br>
+            <p> Sales Gallery, Star City </p>
+            <svg onclick="map();" class="locationImg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path d="M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 128a64 64 0 1 1 0 128 64 64 0 1 1 0-128z"/></svg>
+         </div>
+      </div>
+
+      <div class="col-25 contact-us">
+         <div>
+            <p class="bold"> Contact Us - </p><br>
+            <ul type="none">
+               <li> 09-420266662 </li>
+               <li> 09-7833392009 </li>
+            </ul>
+            <div class="socialMedia">
+               <svg class="facebookImg" onclick="togglePopUpFB()" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M400 32H48A48 48 0 0 0 0 80v352a48 48 0 0 0 48 48h137.25V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.27c-30.81 0-40.42 19.12-40.42 38.73V256h68.78l-11 71.69h-57.78V480H400a48 48 0 0 0 48-48V80a48 48 0 0 0-48-48z"/></svg>
+            </div>
+         </div>
+      </div>
+
+      <div class="bottomArea2">
+         <div>
+            <img class="bottomAreaLogo" src="img/logo.png">
+         </div>
+      </div>
+   </div>
+
+   <div class="popUpBoxCover" id="popUpBoxCover"></div>
+
+   <div class="popUpBoxFB" id="popUpBoxFB">
+      <div class="popUpText">
+         <p> Choose an option to <br> redirect to page </p>
+      </div>
+         <br>
+      <div class="popUpBtn">
+         <div class="popUpBtn1" id="web" onclick="uniRedirect(this.id)">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M400 32H48A48 48 0 0 0 0 80v352a48 48 0 0 0 48 48h137.25V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.27c-30.81 0-40.42 19.12-40.42 38.73V256h68.78l-11 71.69h-57.78V480H400a48 48 0 0 0 48-48V80a48 48 0 0 0-48-48z"/></svg>
+            <label> Website </label>
+         </div>
+         <div class="popUpBtn2" id="app" onclick="uniRedirect(this.id)">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M400 32H48A48 48 0 0 0 0 80v352a48 48 0 0 0 48 48h137.25V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.27c-30.81 0-40.42 19.12-40.42 38.73V256h68.78l-11 71.69h-57.78V480H400a48 48 0 0 0 48-48V80a48 48 0 0 0-48-48z"/></svg>
+            <label> Application </label>
+         </div>
+      </div>
+   </div>
+
+   <script src="js/script.js"></script>
+</body>
+
+</html>

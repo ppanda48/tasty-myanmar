@@ -1,0 +1,22 @@
+* {
+   margin: 0;
+   padding: 0;
+   font-family: 'Rubik',monospace,'sans-serif';
+}
+
+.tmp {
+   width: fit-content;
+   text-align: center;
+   margin-inline: auto;
+   margin-top: 150px;
+}
+
+.constructionImg {
+   width: 200px;
+}
+
+.constructionText {
+   position: relative;
+   top: 10px;
+   font-size: 20px;
+}

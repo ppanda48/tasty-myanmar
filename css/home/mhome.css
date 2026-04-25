@@ -1,0 +1,118 @@
+.col-1, .col-2 {
+   display: block;
+   width: 49vw;
+}
+
+.col-1 div {
+   width: calc(100vw - 100px);
+   text-align: justify;
+   position: relative;
+   left: calc(50vw - ((100vw - 100px) / 2));
+   top: 150px;
+}
+
+/* Card Styles */
+
+.card img {
+   width: 50px;
+   height: 46px;
+   margin-bottom: 10px;
+}
+
+.sCard img {
+   height: 52px;
+}
+
+.sCard {
+   position: relative;
+   bottom: 10px;
+}
+
+@media only screen and (min-width: 600px) and (max-width: 1250px){
+   .col-2 img {
+      width: 500px;
+      margin: 0;
+      position: relative;
+      left: calc(50vw - 250px);
+      top: 200px;
+      box-shadow: 8px 8px 5px gray;
+   }
+}
+
+@media only screen and (max-width: 600px){
+   .col-2 img {
+      width: calc(100vw - 100px);
+      margin: 0;
+      position: relative;
+      left: calc(50vw - ((100vw - 100px) / 2));
+      top: 200px;
+      box-shadow: 8px 8px 5px gray;
+   }
+}
+
+@media only screen and (min-width: 530px) and (max-width: 1100px) {
+   .col-33 {
+      display: inline-block;
+      width: 33%;
+   }
+   
+   .card {
+      width: max-content;
+      height: max-content;
+      padding-block: 45px;
+      padding-inline: 55px;
+      margin: auto;
+      text-align: center;
+      background-color: #ededed;
+      border-radius: 10px;
+      box-shadow: 7px 7px 10px gray;
+   }
+}
+
+@media only screen and (min-width: 530px) and (max-width: 800px) {
+   .col-33 {
+      display: inline-block;
+      width: 49%;
+   }
+
+   .mBigCard {
+      width: 100%;
+      margin-top: 50px;
+   }
+   
+   .card {
+      width: max-content;
+      height: max-content;
+      padding-block: 45px;
+      padding-inline: 55px;
+      margin: auto;
+      text-align: center;
+      background-color: #ededed;
+      border-radius: 10px;
+      box-shadow: 7px 7px 10px gray;
+   }
+}
+
+@media only screen and (max-width: 530px) {
+   .col-33 {
+      display: block;
+      width: 100%;
+      margin-top: 25px;
+   }
+
+   .mBigCard {
+      margin-top: 37px;
+   }
+   
+   .card {
+      width: calc(100vw - 250px);
+      height: max-content;
+      padding-block: 45px;
+      padding-inline: 55px;
+      margin: auto;
+      text-align: center;
+      background-color: #ededed;
+      border-radius: 10px;
+      box-shadow: 7px 7px 10px gray;
+   }
+}

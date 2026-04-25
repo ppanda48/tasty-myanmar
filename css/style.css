@@ -1,0 +1,517 @@
+* {
+   margin: 0;
+   padding: 0;
+   font-family: 'Rubik','sans-serif';
+}
+
+body {
+   overflow-y: hidden;
+   overflow-x: hidden;
+}
+
+#preloader {
+   background: #fffafc url(penpreloader.gif) no-repeat center;
+   /* background-size: 35%; */
+   background-size: 250px;
+   height: 100vh;
+   width: 100vw;
+   position: fixed;
+   z-index: 100;
+}
+
+.nav {
+   position: sticky;
+   top: 0;
+   height: 88px;
+   font-size: 18px;
+   background-color: #ededed;
+   box-shadow: 2px 0px 10px gray;
+   z-index: 99;
+}
+
+.logo {
+   width: 40px;
+   margin-top: 21px;
+   margin-left: 21px;
+}
+
+.title, .serviceText {
+   position: relative;
+   left: 10px;
+   bottom: 22px;
+}
+
+.serviceText {
+   font-size: 13px;
+   position: relative;
+   left: 76px;
+   bottom: 24px;
+}
+
+.menuBox {
+   display: inline-block;
+   position: fixed;
+   right: 55px;
+   top: 28px;
+}
+
+.menuBox li {
+   display: inline-block;
+   margin-left: 15px;
+   padding-block: 5px;
+   padding-inline: 10px;
+   border-radius: 5px;
+   background-color: #ededed;
+   transition: all 0.3s;
+}
+
+.menuBox li:hover {
+   background-color: #f8f8ff;
+   cursor: pointer;
+}
+
+.menuBox li a {
+   color: black;
+   text-decoration: none;
+}
+
+.staff {
+   opacity: 0.5;
+}
+
+.mMenuBox, .showMMenu {
+   display: none;
+}
+
+.showMMenu {
+   width: fit-content;
+   height: fit-content;
+   position: fixed;
+   right: 30px;
+   top: 32px;
+}
+
+.showMMenu div{
+   width: 35px;
+   height: 5px;
+   border-radius: 5px;
+   background-color: #000;
+}
+
+#bar2, #bar3 {
+   margin-top: 5px;
+}
+
+.mMenuBox {
+   position: fixed;
+   top: 78px;
+   right: 0;
+   width: fit-content;
+   height: fit-content;
+   background-color: #ededed;
+   padding-top: 10px;
+   text-align: center;
+   border-bottom: 2px solid black;
+   z-index: 98;
+}
+
+.mMenuBox ul li a{
+   color: black;
+   text-decoration: none;
+   line-height: 35px;
+   padding-block: 8px;
+   padding-inline: 12px;
+}
+
+.mMenuBox ul li {
+   width: 150px;
+   background-color: #ededed;
+   cursor: pointer;
+}
+
+.mMenuBox ul li:hover {
+   background-color: #f8f8ff;
+}
+
+/* Bottom About Styles */
+
+.bottomArea {
+   height: max-content;
+   background-color: #ededed;
+   box-shadow: 2px 0px 10px gray;
+   font-size: 17.5px;
+}
+
+.col-25 {
+   display: inline-block;
+   width: 24vw;
+   text-align: center;
+}
+
+.col-25 div {
+   width: max-content;
+}
+
+.bold {
+   font-weight: bold;
+}
+
+.links div {
+   margin-left: 50px;
+   margin-top: 50px;
+   text-align: left;
+}
+
+.links ul li {
+   width: fit-content;
+   padding-block: 8px;
+   cursor: pointer;
+}
+
+.links ul a {
+   text-decoration: none;
+   color: black;
+}
+
+.opening-time div {
+   position: relative;
+   bottom: 8px;
+}
+
+.opening-time ul li {
+   margin-bottom: 10px;
+}
+
+.location div {
+   position: relative;
+   bottom: 35px;
+   margin-left: calc((24vw / 2) - 105.5px);
+}
+
+.location p {
+   display: inline-block;
+}
+
+.locationImg {
+   width: 25px;
+   cursor: pointer;
+   position: relative;
+   top: 12px;
+   left: 5px;
+}
+
+.contact-us div {
+   margin: auto;
+}
+
+.facebookImg {
+   width: 30px;
+   margin-top: 10px;
+   cursor: pointer;
+}
+
+.bottomArea2 {
+   width: 100vw;
+}
+
+.bottomArea2 div {
+   display: block;
+   width: max-content;
+   margin: auto;
+   margin-top: 35px;
+}
+
+.bottomAreaLogo {
+   width: 55px;
+}
+
+#version {
+   width: 75px;
+   margin-left: calc(100vw - 90px);
+   margin-top: 10px;
+   text-align: right;
+}
+
+@media only screen and (min-width: 550px) and (max-width: 1100px) {
+   /* .bottomArea {
+      height: 500px; ----------------------------------------------------------
+   } */
+
+   .links, .opening-time {
+      display: inline-block;
+      width: 49vw;
+   }
+
+   .location, .contact-us {
+      display: inline-block;
+      width: 49vw;
+      margin-top: 25px;
+   }
+
+   .opening-time div {
+      position: relative;
+      bottom: 10px;
+      margin: auto;
+   }
+
+   .links div {
+      width: 125px;
+      margin-left: calc((49vw / 2) - (125px / 2));
+   }
+
+   .location div {
+      width: 225px;
+      position: relative;
+      bottom: 45px;
+      margin-left: calc((49vw / 2) - (225px / 2));
+   }
+
+   .bottomArea2 div {
+      margin-top: 45px;
+   }
+   
+   #version {
+      margin-top: 15px;
+   }   
+}
+
+@media only screen and (max-width: 550px) {
+   /* .bottomArea {
+      height: 790px;
+   } */
+
+   .col-25 {
+      display: block;
+      width: 100vw;
+      position: relative;
+   }
+
+   .links {
+      top: 50px;
+   }
+
+   .opening-time {
+      top: 100px;
+   }
+
+   .location {
+      top: 150px;
+   }
+
+   .contact-us {
+      top: 125px;
+   }
+
+   .location, .contact-us {
+      margin-top: 25px;
+   }
+
+   .opening-time div {
+      position: relative;
+      bottom: 10px;
+      margin: auto;
+   }
+
+   .links div {
+      width: 125px;
+      margin-left: calc(49vw - (125px / 2));
+   }
+
+   .location div {
+      width: 225px;
+      position: relative;
+      bottom: 45px;
+      margin-left: calc(49vw - (225px / 2));
+   }
+
+   .bottomArea2 div {
+      margin-top: 175px;
+   }
+   
+   #version {
+      margin-top: 25px;
+   }
+}
+
+/* Pop Up Box */
+
+.popUpBoxCover {
+   display: none;
+   width: 100vw;
+   height: 100vh;
+   position: fixed;
+   left: 0;
+   top: 0;
+   background: #f8f8ff;
+   opacity: 0.25;
+   z-index: 98;
+}
+
+.popUpBoxFB {
+   display: none;
+   width: 350px;
+   height: 250px;
+   padding-inline: 15px;
+   background: #ededed;
+   border-radius: 5px;
+   box-shadow: 2px 2px 5px gray;
+   position: fixed;
+   left: calc(50vw - 175px);
+   top: calc(50vh - 125px);
+   text-align: center;
+   font-size: 17px;
+   z-index: 98;
+}
+
+.popUpBoxFB .popUpText {
+   width: fit-content;
+   height: 25px;
+   margin-inline: auto;
+   margin-top: 50px;
+}
+
+.popUpBoxFB .popUpBtn {
+   margin-top: 50px;
+}
+
+.popUpBoxFB .popUpBtn1, .popUpBoxFB .popUpBtn2 {
+   width: 125px;
+   height: 57px;
+   display: inline-block;
+   background-color: #000;
+   border: 2px solid #000;
+   color: #fff;
+   border-radius: 5px;
+   padding-inline: 15px;
+   cursor: pointer;
+   transition: all 0.3s;
+}
+
+.popUpBoxFB .popUpBtn1:hover, .popUpBoxFB .popUpBtn2:hover {
+   background-color: #fff;
+   color: #000;
+}
+
+.popUpBoxFB .popUpBtn2 {
+   margin-left: 25px;
+}
+
+.popUpBoxFB .popUpBtn1 svg, .popUpBoxFB .popUpBtn2 svg {
+   width: 30px;
+   position: relative;
+   top: 10px;
+   right: 5px;
+}
+
+@media only screen and (max-width: 650px) {
+   .popUpBoxFB {
+      width: 300px;
+      height: 300px;
+      left: calc(50vw - 165px);
+      top: calc(50vh - 150px);
+   }
+
+   .popUpBoxFB .popUpBtn1, .popUpBoxFB .popUpBtn2 {
+      width: 250px;
+   }
+   
+   .popUpBoxFB .popUpBtn2 {
+      margin-left: 0px;
+      margin-top: 10px;
+   }
+}
+
+.popUpBoxStaff {
+   display: none;
+   width: 350px;
+   height: 135px;
+   padding-inline: 15px;
+   background: #ededed;
+   border-radius: 5px;
+   box-shadow: 2px 2px 5px gray;
+   position: fixed;
+   left: calc(50vw - 175px);
+   top: calc(50vh - (135px / 2));
+   text-align: center;
+   font-size: 17px;
+   z-index: 98;
+}
+
+.popUpBoxStaff .popUpText {
+   width: fit-content;
+   height: 25px;
+   margin-inline: auto;
+   margin-top: 20px;
+}
+
+.popUpBoxStaff .popUpInput {
+   width: 150px;
+   height: 25px;
+   border: 2px solid #000;
+   border-radius: 5px;
+   padding-inline: 10px;
+}
+
+.popUpBoxStaff .verifyStaff {
+   width: 75px;
+   height: 28.5px;
+   border: 2px solid #000;
+   border-radius: 5px;
+   cursor: pointer;
+}
+
+.staffPasscodeErr {
+   display: none;
+   color: red;
+   font-size: 13px;
+   margin-top: 7px;
+}
+
+@media only screen and (max-width: 600px) {
+   .popUpBoxStaff {
+      width: 200px;
+      height: 170px;
+      left: calc(50vw - 110px);
+      top: calc(50vh - (170px / 2));
+   }
+   
+   .popUpBoxStaff .popUpInput {
+      width: 150px;
+      padding-inline: 10px;
+   }
+   
+   .popUpBoxStaff .verifyStaff {
+      width: 75px;
+      margin-top: 10px;
+   }
+}
+
+/* Scroll Bar */
+
+::-webkit-scrollbar {
+   width: 6px;
+}
+
+::-webkit-scrollbar-track {
+   background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+   background: #888;
+   border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+   background: #555;
+}
+
+/* Mobile Styles */
+
+@media only screen and (max-width: 750px) {
+   .menuBox {
+      display: none;
+   }
+   .showMMenu {
+      display: block;
+   }
+}

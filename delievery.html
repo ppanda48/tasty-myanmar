@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Tasty Myanmar | Canteen Service</title>
+   <link rel="icon" href="img/favicon.ico">
+   <link rel="stylesheet" href="css/style.css">
+   <link rel="stylesheet" href="css/delievery/delievery.css">
+</head>
+
+<body>
+   <div id="preloader"></div>
+
+   <div class="nav">
+      <img class="logo" src="img/logo.png">
+      <label class="title"> Tasty Myanmar </label><br>
+      <label class="serviceText"> Canteen Service </label>
+      <div class="menuBox">
+         <ul type="none">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="delievery.html">Delievery</a></li>
+            <!-- <li onclick="scrollToAbout(1)">Contact Us</li> -->
+            <li><a href="index.html">Contact Us</a></li>
+         </ul>
+      </div>
+      <div class="showMMenu" id="mMenu">
+         <div id="bar1"></div>
+         <div id="bar2"></div>
+         <div id="bar3"></div>
+      </div>
+   </div>
+   <div class="mMenuBox" id="mMenuBox">
+      <ul type="none">
+         <li><a href="index.html">Home</a></li>
+         <li><a href="delievery.html">Delievery</a></li>
+         <!-- <li onclick="scrollToAbout(1)">Contact Us</li> -->
+         <li><a href="index.html">Contact Us</a></li>
+      </ul>
+   </div>
+
+   <div class="tmp">
+      <img class="constructionImg" src="img/construction.png">
+      <p class="constructionText"> Site under construction! </p>
+   </div>
+
+   <div class="popUpBoxCover" id="popUpBoxCover"></div>
+
+   <div class="popUpBoxFB" id="popUpBoxFB">
+      <div class="popUpText">
+         <p> Choose an option to <br> redirect to page </p>
+      </div>
+         <br>
+      <div class="popUpBtn">
+         <div class="popUpBtn1" id="web" onclick="uniRedirect(this.id)">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M400 32H48A48 48 0 0 0 0 80v352a48 48 0 0 0 48 48h137.25V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.27c-30.81 0-40.42 19.12-40.42 38.73V256h68.78l-11 71.69h-57.78V480H400a48 48 0 0 0 48-48V80a48 48 0 0 0-48-48z"/></svg>
+            <label> Website </label>
+         </div>
+         <div class="popUpBtn2" id="app" onclick="uniRedirect(this.id)">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M400 32H48A48 48 0 0 0 0 80v352a48 48 0 0 0 48 48h137.25V327.69h-63V256h63v-54.64c0-62.15 37-96.48 93.67-96.48 27.14 0 55.52 4.84 55.52 4.84v61h-31.27c-30.81 0-40.42 19.12-40.42 38.73V256h68.78l-11 71.69h-57.78V480H400a48 48 0 0 0 48-48V80a48 48 0 0 0-48-48z"/></svg>
+            <label> Application </label>
+         </div>
+      </div>
+   </div>
+
+   <script src="js/script.js"></script>
+</body>
+
+</html>

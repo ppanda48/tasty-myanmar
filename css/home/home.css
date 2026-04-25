@@ -1,0 +1,94 @@
+* {
+   margin: 0;
+   padding: 0;
+   font-family: 'Rubik',monospace,'sans-serif';
+}
+
+.col-1, .col-2 {
+   display: inline-block;
+   width: 49vw;
+}
+
+.col-1 div {
+   width: 40vw;
+   text-align: justify;
+   position: relative;
+   left: 105px;
+   bottom: 120px;
+}
+
+.col-1 button {
+   padding-block: 5px;
+   padding-inline: 10px;
+   border: 2px solid black;
+   background: black;
+   color: white;
+   cursor: pointer;
+   transition: all 0.3s;
+}
+
+.col-1 button:hover {
+   background: white;
+   color: black;
+   font-weight: bold;
+}
+
+.col-2 img {
+   width: 500px;
+   margin-top: 50px;
+   margin-left: 100px;
+   box-shadow: 7px 7px 10px gray;
+   transition: all 0.3s;
+}
+
+.mText {
+   display: none;
+}
+
+/* Style 2 */
+
+@media only screen and (min-width: 1101px){
+   .col-33 {
+      display: inline-block;
+      width: 33%;
+   }
+   
+   .card {
+      width: max-content;
+      height: max-content;
+      padding-block: 45px;
+      padding-inline: 100px;
+      margin: auto;
+      text-align: center;
+      background-color: #ededed;
+      border-radius: 10px;
+      box-shadow: 7px 7px 10px gray;
+   }
+   
+   .card img {
+      width: 50px;
+      height: 46px;
+      margin-bottom: 10px;
+   }
+   
+   .sCard img {
+      height: 52px;
+   }
+   
+   .sCard {
+      position: relative;
+      bottom: 10px;
+   }
+}
+
+/* Mobile Show */
+
+@media only screen and (max-width: 635px) {
+   .mText {
+      display: block;
+   }
+
+   .lText {
+      display: none;
+   }
+}
